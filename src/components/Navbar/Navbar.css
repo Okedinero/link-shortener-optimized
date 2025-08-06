@@ -1,0 +1,129 @@
+.navbar {
+  padding: 1.5rem 2rem;
+  display: flex;
+  justify-content: center;
+  background-color: white;
+}
+
+.nav-container {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  height: 32px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin-right: 500px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: hsl(257, 7%, 63%);
+  font-weight: 700;
+}
+
+.nav-links a:hover {
+  color: hsl(255, 11%, 22%);
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.login {
+  color: hsl(257, 7%, 63%);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.login:hover {
+  color: hsl(255, 11%, 22%);
+}
+
+.signup {
+  background-color: hsl(180, 66%, 49%);
+  color: white;
+  padding: 0.5rem 1.5rem;
+  border-radius: 24px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.signup:hover {
+  background-color: hsl(180, 66%, 75%);
+}
+
+.hamburger {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .login {
+    margin-right: 40px;
+  }
+
+  .signup {
+    width: 65px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    position: absolute;
+    top: 10%;
+    left: 80%;
+    transform: translateX(-60%);
+    background-color: white;
+    padding: 1.5rem;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    gap: 1rem;
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.1);
+    visibility: hidden;
+    opacity: 0;
+    transition: all 0.3s ease;
+  }
+
+  .nav-buttons {
+    flex-direction: column;
+    position: absolute;
+    top: 32%;
+    left: 80%;
+    transform: translateX(-60%);
+    background-color: white;
+    padding: 12px 25px 30px;
+    width: 82px;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+    gap: 1rem;
+    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.1);
+    visibility: hidden;
+    opacity: 0;
+    transition: all 0.3s ease;
+  }
+
+  .nav-links.open {
+    visibility: visible;
+    opacity: 1;
+  }
+
+  .nav-buttons.open {
+    visibility: visible;
+    opacity: 1;
+  }
+
+  .hamburger {
+    display: block;
+    cursor: pointer;
+    color: black;
+  }
+}

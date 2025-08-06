@@ -1,0 +1,119 @@
+.stats-section {
+  background-color: #f0f1f6;
+  padding: 8rem 2rem;
+  text-align: center;
+}
+
+.stats-intro {
+  max-width: 600px;
+  margin: 0 auto 6rem;
+}
+
+.stats-intro h2 {
+  font-size: 2.5rem;
+  color: hsl(260, 8%, 14%);
+  margin-bottom: 1rem;
+}
+
+.stats-intro p {
+  font-size: 1.1rem;
+  color: hsl(257, 7%, 63%);
+}
+
+.stats-cards-wrapper {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.line {
+  position: absolute;
+  top: 50%;
+  left: 5%;
+  width: 90%;
+  height: 8px;
+  background-color: hsl(180, 66%, 49%);
+  z-index: 0;
+}
+
+.stats-card {
+  background-color: white;
+  padding: 2.5rem 2rem 2rem;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 1;
+  text-align: left;
+  flex: 1;
+}
+
+.card-2 {
+  margin-top: 3rem;
+}
+.card-3 {
+  margin-top: 6rem;
+}
+
+.icon-circle {
+  background-color: hsl(257, 27%, 26%);
+  padding: 1rem;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  position: absolute;
+  top: -30px;
+  left: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stats-card h3 {
+  font-size: 1.25rem;
+  margin-top: 2.5rem;
+  color: hsl(260, 8%, 14%);
+}
+
+.stats-card p {
+  color: hsl(257, 7%, 63%);
+  font-size: 0.95rem;
+  margin-top: 1rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .stats-cards-wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .line {
+    width: 8px;
+    height: 100%;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .stats-card {
+    text-align: center;
+    padding: 2rem 1.5rem;
+  }
+
+  .icon-circle {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .card-2,
+  .card-3 {
+    margin-top: 4rem;
+  }
+
+  .stats-card h3 {
+    margin-top: 3.5rem;
+  }
+}

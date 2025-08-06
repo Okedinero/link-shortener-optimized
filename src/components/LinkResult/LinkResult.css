@@ -1,0 +1,85 @@
+.link-card {
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  padding: 1rem;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+
+.original {
+  word-break: break-all;
+  color: hsl(260, 8%, 14%);
+  font-weight: 500;
+}
+
+.right-side {
+  flex-direction: row;
+  align-items: center;
+  border-top: none;
+  padding-top: 0;
+  gap: 1rem;
+}
+
+.right-side button {
+  background-color: hsl(180, 66%, 49%);
+  color: white;
+  border: none;
+  margin-left: 50px;
+  padding: 1rem 2rem;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.right-side a {
+  color: hsl(180, 66%, 49%);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .link-card {
+    background: white;
+    padding: 1rem;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .original {
+    display: none;
+  }
+
+  .right-side {
+    border-top: 1px solid #eee;
+    padding-top: 1rem;
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+  }
+
+  .right-side a {
+    color: hsl(180, 66%, 49%);
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .right-side button {
+    background-color: hsl(180, 66%, 49%);
+    color: white;
+    border: none;
+    padding: 0.75rem;
+    border-radius: 6px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .right-side button.copied {
+    background-color: hsl(257, 27%, 26%);
+  }
+}

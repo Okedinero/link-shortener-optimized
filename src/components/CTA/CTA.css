@@ -1,0 +1,24 @@
+.cta {
+  background: hsl(257, 27%, 26%);
+  padding: 4rem 2rem;
+  text-align: center;
+  color: white;
+  background-image: url("../../assets/bg-boost-desktop.svg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.cta h2 {
+  font-size: 2rem;
+  margin-bottom: 1.7rem;
+}
+
+.cta-btn {
+  background: hsl(180, 66%, 49%);
+  color: white;
+  padding: 0.75rem 2rem;
+  border-radius: 24px;
+  text-decoration: none;
+  font-weight: bold;
+}
